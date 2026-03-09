@@ -23,13 +23,6 @@ A WordPress plugin that automatically sends reminder emails to Voxel marketplace
 - Voxel Theme 1.5+
 - WP Cron enabled on your server
 
-## ⚙️ Installation
-
-1. Download the latest release ZIP file from the [releases page](https://github.com/blissguy/stripe-onboarding-reminders/releases)
-2. In your WordPress admin, go to Plugins → Add New → Upload Plugin
-3. Choose the downloaded ZIP file and click "Install Now"
-4. Activate the plugin through the 'Plugins' menu
-
 ## 🔧 Configuration
 
 ### Basic Setup
@@ -97,14 +90,6 @@ add_action('sor_after_send_reminder', function($user_id, $status, $success) {
     // Your code here
 }, 10, 3);
 ```
-
-## 📝 Changelog
-
-See [CHANGELOG.md](./CHANGELOG.md) for version history.
-
-## 🐛 Reporting Issues
-
-Found a bug or have a feature request? Please [open an issue](https://github.com/blissguy/stripe-onboarding-reminders/issues).
 
 ## 📜 License
 

@@ -634,8 +634,8 @@ class Stripe_Onboarding_Reminders_Admin
                             <p><?php esc_html_e('This plugin automatically sends reminder emails to users who have not completed their Stripe onboarding process.', 'stripe-onboarding-reminders'); ?></p>
                             <p><?php esc_html_e('Emails are sent based on monthly schedule with rate limiting to prevent excessive notifications.', 'stripe-onboarding-reminders'); ?></p>
                             <p>
-                                <a href="https://github.com/blissguy/stripe-onboarding-reminders" target="_blank"><?php esc_html_e('View Documentation', 'stripe-onboarding-reminders'); ?></a> |
-                                <a href="https://github.com/blissguy/stripe-onboarding-reminders/issues" target="_blank"><?php esc_html_e('Report Issues', 'stripe-onboarding-reminders'); ?></a>
+                                <a href="https://github.com/winstar/stripe-onboarding-reminders-voxel" target="_blank"><?php esc_html_e('View Documentation', 'stripe-onboarding-reminders'); ?></a> |
+                                <a href="https://github.com/winstar/stripe-onboarding-reminders-voxel/issues" target="_blank"><?php esc_html_e('Report Issues', 'stripe-onboarding-reminders'); ?></a>
                             </p>
                             <p class="description"><?php esc_html_e('Version', 'stripe-onboarding-reminders');
                                                     echo ' ' . esc_html(STRIPE_ONBOARDING_REMINDERS_VERSION); ?></p>
@@ -953,7 +953,7 @@ class Stripe_Onboarding_Reminders_Admin
         // Add documentation link
         $docs_link = sprintf(
             '<a href="%s" target="_blank">%s</a>',
-            'https://github.com/blissguy/stripe-onboarding-reminders',
+            'https://github.com/winstar/stripe-onboarding-reminders-voxel',
             __('View details', 'stripe-onboarding-reminders')
         );
 

@@ -2,7 +2,7 @@
 
 /**
  * Plugin Name: Stripe Onboarding Reminders
- * Plugin URI: https://github.com/blissguy/stripe-onboarding-reminders
+ * Plugin URI: https://github.com/winstar/stripe-onboarding-reminders-voxel
  * Description: Automatically send reminder emails to users who haven't completed their Stripe onboarding process.
  * Version: 1.0.1
  * Author: Greyweb Consulting
